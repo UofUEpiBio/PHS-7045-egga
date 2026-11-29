@@ -9,165 +9,166 @@ document updated once a week or whenever there’s a push or pull request.
 It performs a search on PubMed looking for the <a
 href="https://pubmed.ncbi.nlm.nih.gov/?term=agent-based+model&amp;sort=date"
 target="_blank">latest papers about Agent-Based Models</a>. The last
-update was on 2026-11-22 00:06:48.
+update was on 2026-11-29 00:06:41.
 
 <div class="cell">
 
 </div>
 
-1.  [**Evaluation of a spatial microsimulation framework for small-area
-    estimation of population health outcomes using the behavioral risk
-    factor surveillance
-    system.**](https://pubmed.ncbi.nlm.nih.gov/43065008/)
+1.  [**Homeopathy for Hypertension: A Systematic Review and
+    Meta-Analysis.**](https://pubmed.ncbi.nlm.nih.gov/43106159/)
 
-    Von Hoene E, Gupta A, Kavak H, Roess A, Anderson T.
+    Saha S, Saha I, Sumsuzzman DM, Wrzałko D, Singh S, Patare PR,
+    Lakshani JADS, Pathania M, Weiermayer P, Gaertner K, van Haselen R,
+    Singh M, Malik VS, Baumgartner S, Weir MR, Loef M.
 
-    Int J Health Geogr. 2026 Aug 23;25(1):55. doi:
-    10.1186/s12942-026-00485-3.
+    J Integr Complement Med. 2026 Nov 28:27683605261511044. doi:
+    10.1177/27683605261511044. Online ahead of print.
 
-    > Therefore, small area estimation (SAE) techniques are used to
-    > model health outcomes at fine geographic scales. While multilevel
-    > regression modeling is commonly applied, spatial microsimulation
-    > has emerged as a state-of-the-art approach, but its application in
-    > health …
+    > Randomized controlled trials (RCTs) and prospective nonrandomized
+    > studies of interventions (NRSIs) in adults with essential
+    > hypertension or prehypertension comparing HPs with any comparator
+    > were included; primary outcomes were systolic blood pressure (SBP)
+    > and diastolic blood pre …
 
-2.  [**An evaluation of the effect of ambulance strategy on patient
-    mortality outcome from hospital systems: A simulation study in the
-    context of industrial disaster
-    response.**](https://pubmed.ncbi.nlm.nih.gov/43062229/)
+2.  [**Modeling spontaneous hepatitis C virus clearance by age, sex,
+    IFNL4 genotype, and infection history: Implications for simulations
+    of elimination and vaccine
+    trials.**](https://pubmed.ncbi.nlm.nih.gov/43100390/)
 
-    Amakama NJ, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G, Ahmed
-    NB.
+    Gandhi KR, Mao S, Tatara E, Ozik J, Boodram B, Cotler SJ, Major M,
+    Gutfraind A, Dahari H.
 
-    J Emerg Manag. 2026 Special Issue - TIEMS the Next 30
-    Years;24(7):117-132. doi: 10.5055/jem.0947.
+    medRxiv \[Preprint\]. 2026 Nov 20:2026.11.18.26368407. doi:
+    10.64898/2026.11.18.26368407.
 
-    > The strategy employed by the researchers includes utilization of
-    > the agent-based modeling and simulation (ABMS) tool (NetLogo
-    > 6.3.0). This approach involves the representation of agents within
-    > a system governed by simple rules and objectives and their interac
-    > …
+    > However, variation in spontaneous HCV clearance was previously
+    > modeled using relatively simple approaches with fixed
+    > probabilities by sex. Here, we developed a literature-informed
+    > clearance algorithm that considers age, sex, interferon lambda 4 (
+    > IFNL4 ) genotype, and infe …
 
-3.  [**Economic and behavioural policy coupling has divergent effects on
-    electric vehicle adoption at individual and system
-    scales.**](https://pubmed.ncbi.nlm.nih.gov/43061012/)
+3.  [**Computational modeling of breast cancer metastases predicts
+    response to dual checkpoint inhibition and reveals
+    spatially-informed
+    treatments.**](https://pubmed.ncbi.nlm.nih.gov/43100257/)
 
-    Günther A, van der Kam M, Hadian Rasanan AH, Gluth S, Hahnel UJJ.
+    King T, Gonzalez E, Roussos Torres ET, Finley SD.
 
-    Nat Energy. 2026;11(11):1532-1547. doi: 10.1038/s41560-026-02114-6.
-    Epub 2026 Aug 17.
+    bioRxiv \[Preprint\]. 2026 Nov 19:2026.10.16.759478. doi:
+    10.64898/2026.10.16.759478.
 
-    > Across four countries (Mexico, South Africa, the USA and the UK; N
-    > = 1,589), we assessed attention towards EV information in EV
-    > choice experiments and integrated decision outcome data into a
-    > behavioural agent-based diffusion model (ABM). The policies
-    > competed …
+    > To investigate this phenomenon, we developed an agent-based model
+    > of cell-cell interactions within the tumor microenvironment,
+    > specifically tuned to in vivo data from murine breast-to-lung
+    > metastases. …We also modeled the effect of immune checkpoint …
 
-4.  [**A Layered Co-Culture Device and Agent Model for HDM-Primed
-    Epithelial Promotion of DC
-    Activation.**](https://pubmed.ncbi.nlm.nih.gov/43060646/)
+4.  [**Predators and wildlife management shape local-scale nutrient
+    heterogeneity by altering carcass deposition
+    rates.**](https://pubmed.ncbi.nlm.nih.gov/43098717/)
 
-    Chen M, Yang Y, Yang SM, Li Z, Fang Z, Zhang W, Zhang B.
+    Abraham AJ, Trepel J, Kristensen JA, Ambus P, Bump JK, Burkepile DE,
+    Doughty CE, Duvall ES, Elbroch M, Ferraro K, Gahbauer M, Gelin U,
+    Lemoine N, Monk J, Müller J, Peziol M, Reed CG, Schimel JP, Smit
+    IPJ, Thompson DI, du Toit J, Heurich M, le Roux E.
 
-    Cell Mol Bioeng. 2026 Sep 25;19(5):711-722. doi:
-    10.1007/s12195-026-00948-4. eCollection 2026 Oct.
+    J Anim Ecol. 2026 Nov 26. doi: 10.1111/1365-2656.70400. Online ahead
+    of print.
 
-    > This study aimed to establish a layered co-culture device (LCCD)
-    > coupled with agent-based modeling to investigate house dust mite
-    > (HDM)-induced epithelial regulation of dendritic cell (DC)
-    > activation. …CONCLUSION: The LCCD coupled with agent-based …
+    > Our dataset was derived from four continents, spanned body masses
+    > 10-4000 kg and extended from 0 to 12 years after the carcass was
+    > deposited. We used Generalised Additive Mixed Models and
+    > integrated the resulting predictions of carcass-derived nutrient
+    > elevation and persis …
 
-5.  [**Data-driven simulations elucidate how lymphocyte motility
-    behaviors influence cell-cell interactions within germinal
-    centers.**](https://pubmed.ncbi.nlm.nih.gov/43060056/)
+5.  [**From low to high transmission: diversity-dependent responses of
+    Plasmodium falciparum population structure to transmission
+    intensity.**](https://pubmed.ncbi.nlm.nih.gov/43094416/)
 
-    Sivakumar N, Min C, Choe K, Seth D, Xu C, Béguelin W, Phillip JM,
-    Mac Gabhann F.
+    Suarez-Salazar D, Corredor-Espinel V, Santos-Vega M.
 
-    bioRxiv \[Preprint\]. 2026 Nov 5:2025.08.05.668700. doi:
-    10.1101/2025.08.05.668700.
+    Philos Trans R Soc Lond B Biol Sci. 2026 Nov 26;381(1964):20250301.
+    doi: 10.1098/rstb.2025.0301.
 
-    > We then developed and validated a three-dimensional agent-based
-    > model to quantify the effect of these individual motility
-    > behaviors on B-T interactions. Our model predicted that B cells
-    > exhibiting slow motility behaviors (B5-B7) and T cells exhibiting
-    > …
+    > To isolate these effects from migration, selection, treatment and
+    > host immunity, we developed a neutral stochastic agent-based model
+    > of a closed human-mosquito transmission system integrating SEIS
+    > (susceptible-exposed-infectious-susceptible) epidemiological d …
 
-6.  [**Spatial Model Selection and Uncertainty Quantification: Comparing
-    Continuous and Discrete Wound Healing
-    Models.**](https://pubmed.ncbi.nlm.nih.gov/43057420/)
+6.  [**Hierarchical Two-Agent Reinforcement Learning for Long-Horizon
+    Energy Optimization and Short-Horizon Navigation in Autonomous
+    Electric Boats.**](https://pubmed.ncbi.nlm.nih.gov/43092644/)
 
-    Nardini JT, Gevertz JL.
+    Mari Z, Vassard Q, Nawaf MM, Pasquet J.
 
-    Math Biosci. 2026 Nov 19:109849. doi: 10.1016/j.mbs.2026.109849.
+    Sensors (Basel). 2026 Nov 13;26(22):7167. doi: 10.3390/s26227167.
+
+    > The system integrates two independently trained agents: an energy
+    > optimization agent based on an importance-weighted actor-learner
+    > architecture, selected for its ability to handle long-horizon
+    > decision-making and distributed training, and a navigation agent
+    > trained …
+
+7.  [**A Preliminary Coupled Quorum Sensing-Chemotaxis-Flocking
+    Framework for Oil Field Bacterial Collective
+    Motion.**](https://pubmed.ncbi.nlm.nih.gov/43092388/)
+
+    Zhang Z, Ma X, Zhan J.
+
+    Microorganisms. 2026 Nov 3;14(11):2524. doi:
+    10.3390/microorganisms14112524.
+
+    > While each process has been studied extensively in isolation, no
+    > unified framework has integrated all three into a single
+    > mathematical model. Here, we present a deterministic coupled
+    > ordinary differential equation (ODE) and partial differential
+    > equation (PDE) framework tha …
+
+8.  [**Diagnostic accuracy of large language models for rare diseases: a
+    systematic review and
+    meta-analysis.**](https://pubmed.ncbi.nlm.nih.gov/43086290/)
+
+    Nguyen MH, Yang CT, Cassini TA, Ma F, Hamid R, Bastarache L,
+    Peterson JF, Xu H, Li L, Ma S, Shyr C.
+
+    NPJ Digit Med. 2026 Aug 12;9(1):954. doi:
+    10.1038/s41746-026-03109-z.
+
+    > Large language models (LLMs) have been evaluated as tools to
+    > assist rare disease diagnosis, yet evidence on their accuracy
+    > remains fragmented. …Augmented LLM systems incorporating
+    > retrieval, agent-based reasoning, or fine-tuning (k = 8) achieved
+    > R@1 of 52.5 …
+
+9.  [**Drifting behaviour in social bees: using agent-based modelling to
+    explore the effects of spatial layout on drifting
+    patterns.**](https://pubmed.ncbi.nlm.nih.gov/43085719/)
+
+    Cipriano AP, Bell E, Grüter C.
+
+    J Theor Biol. 2026 Nov 25:112662. doi: 10.1016/j.jtbi.2026.112662.
     Online ahead of print.
 
-    > All data-driven modeling tasks (e.g., parameter estimation,
-    > uncertainty quantification, and data forecasting) require the
-    > selection of a mathematical model. An overlooked aspect of model
-    > selection is modality; for example, there are no guidelines on
-    > when to u …
+    > However, the disparity in methods and hive setups in previous
+    > studies limits our understanding of how drifting is shaped by hive
+    > layout. We developed an agent-based model to study drifting in
+    > social bees as an emergent property of navigational mistakes,
+    > focus …
 
-7.  [**Gray bats heighten their response to social cues when navigating
-    group flight in environments with
-    obstacles.**](https://pubmed.ncbi.nlm.nih.gov/43056314/)
+10. [**A discovery of emergent drivers pipeline uncovers parameter
+    hierarchies in spatiotemporal agent-based tumor
+    models.**](https://pubmed.ncbi.nlm.nih.gov/43084596/)
 
-    Aung E, Abaid N.
+    Chiu PH, Evarts JI, Cain JY, Bagheri N.
 
-    PLoS Comput Biol. 2026 Nov 19;22(11):e1014900. doi:
-    10.1371/journal.pcbi.1014900. eCollection 2026 Nov.
+    PLoS Comput Biol. 2026 Nov 25;22(11):e1014995. doi:
+    10.1371/journal.pcbi.1014995. Online ahead of print.
 
-    > We find that bats tend to stay close to a wall, but space out when
-    > flying in groups. We develop a data-informed agent-based model
-    > which reveals that their social repulsive behavior is strengthened
-    > when challenged to navigate novel obstacles….
-
-8.  [**Can self- or caregiver-administered nasal spray influenza
-    vaccination improve outcomes? An agent-based model using the
-    framework for reconstructing epidemiological
-    dynamics.**](https://pubmed.ncbi.nlm.nih.gov/43053808/)
-
-    Williams KV, Nowalk MP, Krauland MG, Mandell AJ, Roberts MS,
-    Zimmerman RK.
-
-    AJE Adv. 2026 Mar 27;2(2):uuag011. doi: 10.1093/ajeadv/uuag011.
-    eCollection 2026 Apr.
-
-    > Newly licensed self- or caregiver-administered nasal spray live
-    > attenuated influenza vaccine (LAIV), available to order for home
-    > delivery, may improve vaccination coverage (VC) among adults aged
-    > 18-49 overall, as well as among those in this age group who live
-    > in households with s …
-
-9.  [**Spatial multi-agent reinforcement learning for epidemic control
-    with heterogeneous risk
-    preferences.**](https://pubmed.ncbi.nlm.nih.gov/43051060/)
-
-    Liu TC, Lee HW.
-
-    Artif Intell Med. 2026 Nov 12;184:103554. doi:
-    10.1016/j.artmed.2026.103554. Online ahead of print.
-
-    > Non-pharmaceutical interventions during epidemics involve
-    > difficult choices between disease control and economic or social
-    > continuity. Conventional epidemic models often treat populations
-    > as homogeneous and ignore how individual risk preferences shape
-    > adaptive behavior in …
-
-10. [**Interband connectivity and climate shaped Neanderthal extinction
-    and Homo sapiens’
-    dispersal.**](https://pubmed.ncbi.nlm.nih.gov/43050545/)
-
-    Vidal-Cordasco M, Rodríguez-Gómez G, Marín-Arroyo AB.
-
-    Sci Adv. 2026 Nov 20;12(47):eaej5212. doi: 10.1126/sciadv.aej5212.
-    Epub 2026 Nov 18.
-
-    > These spatially explicit estimates were incorporated into an
-    > agent-based model simulating human demographic dynamics under
-    > various scenarios. Results indicate that carrying capacity changes
-    > cannot explain Neanderthal extinction at a continental scale,
-    > though …
+    > Similarly, standard parameter estimation methods for
+    > spatiotemporal models do not rank parameter importance or resolve
+    > equifinality, the property by which different parameter
+    > combinations yield equivalent emergent behaviors. …This pipeline
+    > couples approximate Bayesian co …
 
 ## Code of Conduct
 
