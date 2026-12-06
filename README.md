@@ -9,13 +9,117 @@ document updated once a week or whenever there’s a push or pull request.
 It performs a search on PubMed looking for the <a
 href="https://pubmed.ncbi.nlm.nih.gov/?term=agent-based+model&amp;sort=date"
 target="_blank">latest papers about Agent-Based Models</a>. The last
-update was on 2026-11-29 00:06:41.
+update was on 2026-12-06 00:06:32.
 
 <div class="cell">
 
 </div>
 
-1.  [**Homeopathy for Hypertension: A Systematic Review and
+1.  [**Lung tissue organization shapes influenza spread and immune
+    control.**](https://pubmed.ncbi.nlm.nih.gov/43134408/)
+
+    Blanco-Rodriguez R, Whipple B, Yeboah E, Johnson RR, Maayah F,
+    Alharbi Q, Smith A, Kurdi Y, Miura TA, Hernandez-Vargas EA.
+
+    bioRxiv \[Preprint\]. 2026 Nov 25:2026.11.19.767682. doi:
+    10.64898/2026.11.19.767682.
+
+    > Type I interferon (IFN) is a central defense against influenza A
+    > virus, yet its effectiveness depends on lung tissue organization,
+    > often simplified in mechanistic models. We investigated four IFN
+    > mechanisms-blocking infection, inducing a refractory state,
+    > suppressing virio …
+
+2.  [**Swimming-limited aggregation of bacteria in liquid
+    crystals.**](https://pubmed.ncbi.nlm.nih.gov/43130145/)
+
+    Sintès G, Goral M, López-León T, Lindner A, Tătulea-Codrean M.
+
+    Soft Matter. 2026 Dec 3. doi: 10.1039/d6sm00640j. Online ahead of
+    print.
+
+    > To elucidate the physical mechanism behind this active aggregation
+    > process, we combine our experimental findings with a minimal model
+    > of nearest-neighbour aggregation and agent-based simulations of
+    > active particles aggregating in one dimension. Consistent wit …
+
+3.  [**Change fatigue as social contagion: a network dynamics model of
+    propagation, psychological capital mediation, and leadership
+    buffering.**](https://pubmed.ncbi.nlm.nih.gov/43128483/)
+
+    Jiang L, Zhang J.
+
+    Front Psychol. 2026 Nov 18;17:1860710. doi:
+    10.3389/fpsyg.2026.1860710. eCollection 2026.
+
+    > METHODS: Two survey waves, 12 weeks apart, covering 647 employees
+    > in 19 departments of four firms, supply communication, advice and
+    > emotional support nominations from which we build a weighted
+    > multiplex network; a threshold-based
+    > susceptible-infected-susceptible formalism supplie …
+
+4.  [**From the fluency fallacy to the micro-to-macro validity gap:
+    opportunities and pitfalls of LLMs in social
+    simulation.**](https://pubmed.ncbi.nlm.nih.gov/43121908/)
+
+    Taillandier P, Zucker JD, Grignard A, Gaudou B, Huynh QN, Kong H,
+    Drogoul A.
+
+    Front Artif Intell. 2026 Nov 17;9:1988865. doi:
+    10.3389/frai.2026.1988865. eCollection 2026.
+
+    > We identify contexts in which LLM-based agents offer genuine
+    > operational value, including serious games, participatory
+    > environments, and exploratory modeling, while distinguishing these
+    > uses from confirmatory research with unconstrained models and
+    > precise social for …
+
+5.  [**A study on serious games for crime scene investigation education
+    integrating 3D scanning, virtual reality, and pedagogical
+    agents.**](https://pubmed.ncbi.nlm.nih.gov/43119648/)
+
+    Qiu Y, Qu Y, Yu C, Dou X, Li J.
+
+    Sci Justice. 2026 Nov;66(6):101523. doi:
+    10.1016/j.scijus.2026.101523. Epub 2026 Oct 5.
+
+    > To address these challenges, this study developed and evaluated an
+    > immersive serious game for crime scene investigation education
+    > that integrates 3D scanning, virtual reality, and pedagogical
+    > agents. Guided by the Cognitive-Affective Model of Immersive
+    > Learning (CAMIL), th …
+
+6.  [**What Goes In Must Come Out: Functional Testing for Complex
+    Simulation Models.**](https://pubmed.ncbi.nlm.nih.gov/43114830/)
+
+    Bilinski A, Massa L, Ciaranello AL, Fitzpatrick MC, Giardina J.
+
+    Med Decis Making. 2026 Nov 30:272989X261488066. doi:
+    10.1177/0272989X261488066. Online ahead of print.
+
+    > Adapting a functional testing paradigm from software engineering,
+    > we propose a systematic process for verifying that a model’s
+    > written description, including input parameters and structural
+    > assumptions, is accurately reflected in its code. …To address this
+    > challen …
+
+7.  [**Exploring Applications of Agent-Based Modeling to Support
+    Resilient Dialysis Service Delivery Under Disruptive Extreme Events:
+    A Scoping Review.**](https://pubmed.ncbi.nlm.nih.gov/43108962/)
+
+    Reinheimer IC, Litvin Raffin L, Corrêa Dos Santos A, Seidler F,
+    Raupp Musse S, Poli-de-Figueiredo CE.
+
+    Health Serv Insights. 2026 Nov 18;19:11786329261502453. doi:
+    10.1177/11786329261502453. eCollection 2026.
+
+    > BACKGROUND: Patients dependent on renal replacement therapy are
+    > highly vulnerable during acute-onset disruptive events as dialysis
+    > delivery relies on critical infrastructure, logistics, and
+    > coordinated care networks. Agent-Based Modeling (ABM) can
+    > explicitly …
+
+8.  [**Homeopathy for Hypertension: A Systematic Review and
     Meta-Analysis.**](https://pubmed.ncbi.nlm.nih.gov/43106159/)
 
     Saha S, Saha I, Sumsuzzman DM, Wrzałko D, Singh S, Patare PR,
@@ -31,7 +135,7 @@ update was on 2026-11-29 00:06:41.
     > were included; primary outcomes were systolic blood pressure (SBP)
     > and diastolic blood pre …
 
-2.  [**Modeling spontaneous hepatitis C virus clearance by age, sex,
+9.  [**Modeling spontaneous hepatitis C virus clearance by age, sex,
     IFNL4 genotype, and infection history: Implications for simulations
     of elimination and vaccine
     trials.**](https://pubmed.ncbi.nlm.nih.gov/43100390/)
@@ -45,10 +149,10 @@ update was on 2026-11-29 00:06:41.
     > However, variation in spontaneous HCV clearance was previously
     > modeled using relatively simple approaches with fixed
     > probabilities by sex. Here, we developed a literature-informed
-    > clearance algorithm that considers age, sex, interferon lambda 4 (
-    > IFNL4 ) genotype, and infe …
+    > clearance algorithm that considers age, sex, interferon lambda 4
+    > (IFNL4) genotype, and infect …
 
-3.  [**Computational modeling of breast cancer metastases predicts
+10. [**Computational modeling of breast cancer metastases predicts
     response to dual checkpoint inhibition and reveals
     spatially-informed
     treatments.**](https://pubmed.ncbi.nlm.nih.gov/43100257/)
@@ -62,113 +166,6 @@ update was on 2026-11-29 00:06:41.
     > of cell-cell interactions within the tumor microenvironment,
     > specifically tuned to in vivo data from murine breast-to-lung
     > metastases. …We also modeled the effect of immune checkpoint …
-
-4.  [**Predators and wildlife management shape local-scale nutrient
-    heterogeneity by altering carcass deposition
-    rates.**](https://pubmed.ncbi.nlm.nih.gov/43098717/)
-
-    Abraham AJ, Trepel J, Kristensen JA, Ambus P, Bump JK, Burkepile DE,
-    Doughty CE, Duvall ES, Elbroch M, Ferraro K, Gahbauer M, Gelin U,
-    Lemoine N, Monk J, Müller J, Peziol M, Reed CG, Schimel JP, Smit
-    IPJ, Thompson DI, du Toit J, Heurich M, le Roux E.
-
-    J Anim Ecol. 2026 Nov 26. doi: 10.1111/1365-2656.70400. Online ahead
-    of print.
-
-    > Our dataset was derived from four continents, spanned body masses
-    > 10-4000 kg and extended from 0 to 12 years after the carcass was
-    > deposited. We used Generalised Additive Mixed Models and
-    > integrated the resulting predictions of carcass-derived nutrient
-    > elevation and persis …
-
-5.  [**From low to high transmission: diversity-dependent responses of
-    Plasmodium falciparum population structure to transmission
-    intensity.**](https://pubmed.ncbi.nlm.nih.gov/43094416/)
-
-    Suarez-Salazar D, Corredor-Espinel V, Santos-Vega M.
-
-    Philos Trans R Soc Lond B Biol Sci. 2026 Nov 26;381(1964):20250301.
-    doi: 10.1098/rstb.2025.0301.
-
-    > To isolate these effects from migration, selection, treatment and
-    > host immunity, we developed a neutral stochastic agent-based model
-    > of a closed human-mosquito transmission system integrating SEIS
-    > (susceptible-exposed-infectious-susceptible) epidemiological d …
-
-6.  [**Hierarchical Two-Agent Reinforcement Learning for Long-Horizon
-    Energy Optimization and Short-Horizon Navigation in Autonomous
-    Electric Boats.**](https://pubmed.ncbi.nlm.nih.gov/43092644/)
-
-    Mari Z, Vassard Q, Nawaf MM, Pasquet J.
-
-    Sensors (Basel). 2026 Nov 13;26(22):7167. doi: 10.3390/s26227167.
-
-    > The system integrates two independently trained agents: an energy
-    > optimization agent based on an importance-weighted actor-learner
-    > architecture, selected for its ability to handle long-horizon
-    > decision-making and distributed training, and a navigation agent
-    > trained …
-
-7.  [**A Preliminary Coupled Quorum Sensing-Chemotaxis-Flocking
-    Framework for Oil Field Bacterial Collective
-    Motion.**](https://pubmed.ncbi.nlm.nih.gov/43092388/)
-
-    Zhang Z, Ma X, Zhan J.
-
-    Microorganisms. 2026 Nov 3;14(11):2524. doi:
-    10.3390/microorganisms14112524.
-
-    > While each process has been studied extensively in isolation, no
-    > unified framework has integrated all three into a single
-    > mathematical model. Here, we present a deterministic coupled
-    > ordinary differential equation (ODE) and partial differential
-    > equation (PDE) framework tha …
-
-8.  [**Diagnostic accuracy of large language models for rare diseases: a
-    systematic review and
-    meta-analysis.**](https://pubmed.ncbi.nlm.nih.gov/43086290/)
-
-    Nguyen MH, Yang CT, Cassini TA, Ma F, Hamid R, Bastarache L,
-    Peterson JF, Xu H, Li L, Ma S, Shyr C.
-
-    NPJ Digit Med. 2026 Aug 12;9(1):954. doi:
-    10.1038/s41746-026-03109-z.
-
-    > Large language models (LLMs) have been evaluated as tools to
-    > assist rare disease diagnosis, yet evidence on their accuracy
-    > remains fragmented. …Augmented LLM systems incorporating
-    > retrieval, agent-based reasoning, or fine-tuning (k = 8) achieved
-    > R@1 of 52.5 …
-
-9.  [**Drifting behaviour in social bees: using agent-based modelling to
-    explore the effects of spatial layout on drifting
-    patterns.**](https://pubmed.ncbi.nlm.nih.gov/43085719/)
-
-    Cipriano AP, Bell E, Grüter C.
-
-    J Theor Biol. 2026 Nov 25:112662. doi: 10.1016/j.jtbi.2026.112662.
-    Online ahead of print.
-
-    > However, the disparity in methods and hive setups in previous
-    > studies limits our understanding of how drifting is shaped by hive
-    > layout. We developed an agent-based model to study drifting in
-    > social bees as an emergent property of navigational mistakes,
-    > focus …
-
-10. [**A discovery of emergent drivers pipeline uncovers parameter
-    hierarchies in spatiotemporal agent-based tumor
-    models.**](https://pubmed.ncbi.nlm.nih.gov/43084596/)
-
-    Chiu PH, Evarts JI, Cain JY, Bagheri N.
-
-    PLoS Comput Biol. 2026 Nov 25;22(11):e1014995. doi:
-    10.1371/journal.pcbi.1014995. Online ahead of print.
-
-    > Similarly, standard parameter estimation methods for
-    > spatiotemporal models do not rank parameter importance or resolve
-    > equifinality, the property by which different parameter
-    > combinations yield equivalent emergent behaviors. …This pipeline
-    > couples approximate Bayesian co …
 
 ## Code of Conduct
 
